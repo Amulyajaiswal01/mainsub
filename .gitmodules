@@ -1,0 +1,6 @@
+[submodule "TestB"]
+	path = TestB
+	url = file://C:/Users/Amulya.Jaiswal/newsub/TestA/TestB
+[submodule "TestC"]
+	path = TestC
+	url = file://C:/Users/Amulya.Jaiswal/newsub/TestA/TestC
